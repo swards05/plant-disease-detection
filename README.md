@@ -18,6 +18,7 @@ A CNN-based web application that detects plant leaf diseases from images.
 ## 🐳 Run with Docker
 
 docker build -t plant-disease-app .
+
 docker run -p 8501:8501 plant-disease-app
 
 Open http://localhost:8501
