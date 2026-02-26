@@ -31,7 +31,7 @@ PlantVillage dataset
 The trained model file is not included due to GitHub size limits.
 
 Download the model from:
-👉 [Add your Google Drive / Kaggle link here]
+👉 [(https://drive.google.com/file/d/1YFdqDVcfBwdJX7VrlqKd1gVHv0iwHe7l/view?usp=drive_link)]
 
 Place the file inside:
 
