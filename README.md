@@ -26,5 +26,16 @@ Open http://localhost:8501
 ## 📷 Dataset
 PlantVillage dataset
 
+## ⚠️ Model File
+
+The trained model file is not included due to GitHub size limits.
+
+Download the model from:
+👉 [Add your Google Drive / Kaggle link here]
+
+Place the file inside:
+
+app/trained_model/
+
 ## 📌 Author
 Swathi D
